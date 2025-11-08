@@ -16,6 +16,7 @@ This is a big project, and I'm going to start by outlining a few basic steps tha
 
 # Parts/Components
 ![Raspberry Pi CM5](https://assets.raspberrypi.com/static/b78490cdba3951999078ac5495c2a463/c95d9/cm5.webp)
+
 These are the parts that I think I could (and will, if it all works out) use for this project.
 - Raspberry Pi CM5 (Wireless, 8GB RAM)
   - This covers the processing as well as WiFi and Bluetooth.
